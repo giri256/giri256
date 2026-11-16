@@ -59,19 +59,17 @@
       "image": "projects/secure-klipper.png"
     },
     {
-      "name": "statsify",
-      "title": "Statsify",
-      "tagline": "Private Spotify listening stats.",
-      "metric": "Local-first · web + desktop companion",
+      "name": "openai-free-tokens-guard",
+      "title": "openai-free-tokens-guard",
+      "tagline": "Stay inside OpenAI's free daily tokens (250K + 2.5M/day on the $5 Build tier). Meter, 85/95% alerts, agent handoff, hard block before paid usage. Spec to port into any app + ready-made opencode plugin.",
+      "metric": null,
       "stack": [
-        "TypeScript",
-        "Chrome extension",
-        "SQLite"
+        "JavaScript"
       ],
-      "accent": "#1ed760",
+      "accent": "#ff7b72",
       "stars": null,
-      "image": "projects/statsify.png"
+      "image": "projects/openai-free-tokens-guard.png"
     }
   ],
-  "moreProjects": 4
+  "moreProjects": 5
 }
