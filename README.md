@@ -30,7 +30,7 @@
 | **[openai-free-tokens-guard](https://github.com/giri256/openai-free-tokens-guard)**<br><sub>JavaScript</sub> | Stay inside OpenAI's free daily tokens (250K + 2.5M/day on the $5 Build tier). Meter, 85/95% alerts, agent handoff, hard block before paid usage. Spec to port into any app + ready-made opencode plugin. | Updated 2026-11-12 |
 | **[Statsify](https://github.com/giri256/statsify)**<br><sub>TypeScript · Chrome extension · SQLite · [site](https://giri256.github.io/statsify/)</sub> | Private Spotify listening stats, with an optional desktop companion app. | All data stays on the device |
 | **[windows-virtual-monitor-loopback](https://github.com/giri256/windows-virtual-monitor-loopback)**<br><sub>C++ · D3D11 · Win32</sub> | Shows a virtual monitor in a window on the same PC, with input forwarding. Uses Windows Graphics Capture and keeps frames on the GPU. | No VM, network or video encoder involved |
-| **[claude-continue](https://github.com/giri256/claude-continue)**<br><sub>JavaScript · Manifest V3</sub> | A Chrome Extension that automatically resumes your Claude.ai chats the exact moment your message limit resets. chrome-extension, manifest-v3, claude-ai, automation, productivity, javascript | Updated 2026-07-11 |
+| **[filament-segmentation-2026](https://github.com/giri256/filament-segmentation-2026)**<br><sub>Python</sub> | Solar Filament Segmentation Challenge 2026: learned instance selection on a component-tree candidate bank, with a rotated-crop refiner | Updated 2026-11-07 |
 
 ## Merged upstream
 
@@ -119,5 +119,5 @@
 - **Say what was and wasn't tested.** Every PR states how it was verified.
 
 <p align="center">
-  <sub>Based in India · 245 contributions in the last 12 months · This page rebuilds itself weekly from live GitHub data (<a href="./scripts/build.mjs">generator</a>, <a href="./banners">Remotion banners</a>) · Last refreshed <!--updated-->2026-11-16</sub>
+  <sub>Based in India · 245 contributions in the last 12 months · This page rebuilds itself weekly from live GitHub data (<a href="./scripts/build.mjs">generator</a>, <a href="./banners">Remotion banners</a>) · Last refreshed <!--updated-->2026-11-23</sub>
 </p>
