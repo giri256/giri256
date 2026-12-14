@@ -86,7 +86,7 @@
 </details>
 
 <details>
-<summary><b>25 pull requests in review</b> at SeleniumHQ, rust-lang, spf13, arduino, prompt-toolkit, micropython and more</summary>
+<summary><b>24 pull requests in review</b> at SeleniumHQ, rust-lang, spf13, arduino, prompt-toolkit, micropython and more</summary>
 
 - [SeleniumHQ/selenium #18228](https://github.com/SeleniumHQ/selenium/pull/18228): \[atoms\] Report elements a scroller can bring into view as scrollable
 - [rust-lang/mdBook #3169](https://github.com/rust-lang/mdBook/pull/3169): Fix print output inheriting screen theme colors
@@ -119,5 +119,5 @@
 - **Say what was and wasn't tested.** Every PR states how it was verified.
 
 <p align="center">
-  <sub>Based in India · 246 contributions in the last 12 months · This page rebuilds itself weekly from live GitHub data (<a href="./scripts/build.mjs">generator</a>, <a href="./banners">Remotion banners</a>) · Last refreshed <!--updated-->2026-11-30</sub>
+  <sub>Based in India · 246 contributions in the last 12 months · This page rebuilds itself weekly from live GitHub data (<a href="./scripts/build.mjs">generator</a>, <a href="./banners">Remotion banners</a>) · Last refreshed <!--updated-->2026-12-14</sub>
 </p>
